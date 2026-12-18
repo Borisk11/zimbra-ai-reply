@@ -406,3 +406,9 @@ docs/
 scripts/
   test-backend.sh               # smoke-тест
 ```
+
+---
+
+## Лицензия
+
+MIT License — см. [LICENSE](LICENSE).

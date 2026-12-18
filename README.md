@@ -406,3 +406,9 @@ docs/
 scripts/
   test-backend.sh               # smoke test
 ```
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
