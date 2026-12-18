@@ -1,0 +1,18 @@
+{
+  "model": "qwen2.5:14b",
+  "ollama_url": "http://<AI_SERVER_IP>:11434",
+  "ollama_timeout": 180,
+  "keep_alive": "30m",
+  "num_ctx": 8192,
+  "num_predict": 700,
+  "temperature": 0.4,
+  "top_p": 0.9,
+  "repeat_penalty": 1.05,
+  "max_input_chars": 14000,
+  "language": "ru",
+  "tone": "business",
+  "think": false,
+  "allow_client_overrides": ["language", "tone"],
+  "system_prompt": "",
+  "system_prompt_file": ""
+}

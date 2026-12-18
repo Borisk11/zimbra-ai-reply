@@ -1,0 +1,21 @@
+[Unit]
+Description=Zimbra AI Reply backend (local Ollama)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=zimbra
+Group=zimbra
+EnvironmentFile=/etc/zimbra-ai-reply.env
+ExecStart=/usr/bin/python3 /opt/zimbra-ai-reply/ai_reply_server.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

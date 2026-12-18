@@ -1,0 +1,27 @@
+{
+  "private": true,
+  "name": "zimbra-ai-reply",
+  "version": "1.2.1",
+  "description": "AI reply draft button for Zimbra Modern UI backed by a local Ollama model",
+  "main": "build/index.js",
+  "module": "src/index.js",
+  "scripts": {
+    "build": "zimlet build",
+    "watch": "zimlet watch",
+    "start": "zimlet watch",
+    "package": "zimlet package --name \"$npm_package_name\" --pkg-version $npm_package_version --description \"$npm_package_description\" --label \"AI Reply\" --zimbraXVersion '>=1.0.0'"
+  },
+  "keywords": [
+    "zimlet",
+    "Zimbra",
+    "Ollama",
+    "AI"
+  ],
+  "author": "",
+  "devDependencies": {
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/plugin-proposal-nullish-coalescing-operator": "^7.18.6",
+    "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+    "@zimbra/zimlet-cli": "^12.12.0"
+  }
+}

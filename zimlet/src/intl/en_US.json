@@ -1,0 +1,6 @@
+{
+  "zimlet": {
+    "label": "AI Reply (Ollama)",
+    "description": "Adds a button to the mail composer that generates a reply draft from the email thread using a local Ollama model."
+  }
+}

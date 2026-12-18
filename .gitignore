@@ -1,0 +1,8 @@
+node_modules/
+build/
+pkg/
+__pycache__/
+*.pyc
+*.zip
+.env
+zimlet/package-lock.json
